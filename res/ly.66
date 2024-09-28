@@ -1,0 +1,14 @@
+[main]
+@type = classic
+@version = 1.0.2
+@description = "TUI display manager"
+@user = ( root )
+@depends = ( dbus )
+@optsdepends = ( consolekit seatd )
+@timeout-kill = 3000
+
+[start]
+@execute = ( /usr/bin/ly-dm )
+
+[stop]
+@execute = ( /usr/bin/s6-rmrf /run/ly-dm )"
